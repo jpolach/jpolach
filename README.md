@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+- 🔭 I’m currently working on
+  - [Nextcloud Migration](https://github.com/CESNET/nextcloud-migration)
+  - [DU Docs](https://github.com/CESNET/du-docs)
